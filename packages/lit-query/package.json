@@ -1,6 +1,6 @@
 {
   "name": "@tanstack/lit-query",
-  "version": "0.2.7",
+  "version": "0.2.8-beta.0",
   "description": "Lit adapter for TanStack Query Core",
   "author": "tannerlinsley",
   "license": "MIT",
@@ -64,7 +64,7 @@
     "lit": "^3.3.1"
   },
   "peerDependencies": {
-    "@tanstack/query-core": "^5.0.0",
+    "@tanstack/query-core": "^6.0.0-beta.5",
     "lit": ">=2.8.0 <4"
   },
   "devDependencies": {

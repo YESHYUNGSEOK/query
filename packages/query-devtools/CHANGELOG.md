@@ -1,5 +1,7 @@
 # @tanstack/query-devtools
 
+## 6.0.0-beta.5
+
 ## 5.101.0
 
 ### Patch Changes
