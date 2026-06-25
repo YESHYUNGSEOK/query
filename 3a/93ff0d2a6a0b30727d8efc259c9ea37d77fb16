@@ -1,0 +1,25 @@
+packages/query-core/src/__tests__/utils.test.tsx
+  s_e90fbb4c5aeca1::t_1f38a19d1cd8bf 169-190
+packages/query-core/src/utils.ts
+  s_e90fbb4c5aeca1::t_918199de86f4b9 259,262,265-268,271
+  s_e90fbb4c5aeca1::t_58538dc7c63ad2 263-264
+  s_e90fbb4c5aeca1::t_9c2d251e01be3e 260-261,269-270
+.changeset/spicy-dates-match.md
+  s_e90fbb4c5aeca1::t_7e0bef83d050b0 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.11",
+  "base_commit_sha": "3a93ff0d2a6a0b30727d8efc259c9ea37d77fb16",
+  "prompts": {},
+  "sessions": {
+    "s_e90fbb4c5aeca1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "fec4cc3c-e86b-47bc-9d05-8db8f5f6b5f6",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "yeshyungseok <eric.nohhyungseok@gmail.com>"
+    }
+  }
+}
